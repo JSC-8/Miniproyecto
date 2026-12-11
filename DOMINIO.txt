@@ -1,0 +1,29 @@
+DOMINIO
+-------
+Valoración de las actuaciones de los salmistas en las celebraciones.
+Cada registro es una ACTUACIÓN: quién cantó, qué canto, en qué momento
+de la celebración y cómo lo hizo (nota y si afinó).
+
+Entidad: Actuacion (colección "actuaciones" en json-server)
+
+CAMPOS, TIPOS Y CONTROLES
+-------------------------
+Campo         Tipo TS                                   Control del formulario
+id            number                                    (lo asigna json-server)
+fecha         string ("AAAA-MM-DD")                     input type="date"
+salmista      string                                    select
+canto         string                                    input de texto
+momento       Momento (unión de literales: Entrada,     select
+              Gloria, Salmo, Aleluya, Lectura, Paz,
+              Santo, Pan, Vino, Final)
+celebracion   Celebracion (unión de literales:          radio
+              Eucaristía, Palabra, Penitencial)
+nota          number (0 a 10)                           input type="number"
+afinado       boolean                                   checkbox
+comentario    string, opcional                          textarea
+
+Tipos en origen (JSON): texto, numérico y booleano.
+
+CARPETAS
+--------
+Miniproyecto_CRUD           Entrega A: CRUD funcionando, sin diseño
