@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* Tailwind no debe vigilar los datos de json-server: si no, cada cambio en la API recargaría la página */
+@source not "../actuaciones.json";
+
+/* Paleta y tipografía del proyecto (R3 y R5): estilo del cancionero "Resucitó" */
+@theme {
+  --color-fondo: #ffffff;
+  --color-tarjeta: #ffffff;
+  --color-texto: #000000;
+  --color-suave: #4b5563;
+  --color-borde: #d1d5db;
+  --color-acento: #e00000;
+  --color-oro: #f1c232;
+  --color-celeste: #7dd3fc;
+
+  --font-sans: Arial, Helvetica, sans-serif;
+  --font-script: "Caveat", cursive;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+  }
+  body {
+    @apply bg-fondo font-sans text-texto antialiased;
+  }
+}

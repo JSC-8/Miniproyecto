@@ -1,0 +1,14 @@
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import App from "./App.tsx";
+import "@fontsource/caveat/700.css"; // letra manuscrita del subtítulo (incluida en el proyecto, sin depender de internet)
+import "./index.css";
+
+const raiz = document.getElementById("root");
+if (!raiz) throw new Error("No se ha encontrado el elemento #root");
+
+createRoot(raiz).render(
+  <StrictMode>
+    <App />
+  </StrictMode>
+);
